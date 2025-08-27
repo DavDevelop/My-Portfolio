@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio - HTML e CSS</title>
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <div class="page-container">
+
+            <div class="header-container">
+                <header>
+                    <h1>
+                        <code>&lth1></code><br />
+                        I'm Davide,<br />
+                        a <span class="ribeye-marrow yellow">web developer.</span><br />
+                        <code>&lt/h1></code>
+                    </h1>
+                    <nav>
+                        <ul>
+                            <li><a href="#about-me-section">About me</a></li>
+                            <li><a href="#my-projects-section">My Projects</a></li>
+                            <li><a href="#contact-me-section">Contact me</a></li> <!--Collegare poi i vari id-->
+                        </ul>
+                        <img src="./assets/images/icons/menu.svg" class="menu" alt="toggle menu">
+                    </nav>
+                </header>
+            </div>
+
+            <div class="about-me-section-container text-img-type-section-container">
+                <section id="about-me-section" class="text-img-type-section">
+                    <div class="text">
+                        <h2>About me</h2>
+                        <p>I’m Davide, a student from Italy. Until now, I’ve only learnt about the <span class="yellow">HTML</span> and <span class="yellow">CSS</span> languages, along with the Bootstrap framework.</p>  
+                        <p>I’m focusing on <span class="ribeye-marrow yellow bigger-size">Design</span>.</p> 
+                    </div>
+                    <img src="./assets/images/illustrations/web-development-illustration-1.png" alt="two people developing illustration">
+                </section>
+            </div>
+
+            <div class="languages-list-section-container">
+                <section id="languages-list-section">
+                    <ul>
+                        <li><img src="./assets/images/icons/html-5.png" alt="html5 logo"></li>
+                        <li><img src="./assets/images/icons/css-3.png" alt="css3 logo"></li>
+                        <li><img src="./assets/images/icons/bootstrap.png" alt="bootstrap logo"></li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="my-projects-section-container">
+                <section id="my-projects-section">
+                    <h2>My Projects</h2>
+                    <ul class="projects-grid">
+                        <li>
+                            <h3>Luma Bottle</h3>
+                            <a href="./assets/my-projects/luma-bottle-project/index.html">
+                                <img src="./assets/images/projects-screenshots/luma-bottle.png" alt="luma bottle project preview">
+                            </a>
+                        </li>
+                        <li>
+                            <h3>Pricing Table</h3>
+                            <a href="./assets/my-projects/pricing-table-project/index.html">
+                                <img src="./assets/images/projects-screenshots/pricing-table-project.png" alt="pricing table project preview">
+                            </a>
+                        </li>
+                        <li>
+                            <h3>TinDog</h3>
+                            <a href="./assets/my-projects/tindog-project/index.html">
+                                <img src="./assets/images/projects-screenshots/tindog-project.png" alt="tindog project preview">
+                            </a>
+                        </li>
+                        <li>
+                            <h3>Web Design A...</h3>
+                            <a href="./assets/my-projects/web-design-agency-project/index.html">
+                                <img src="./assets/images/projects-screenshots/web-design-agency-project.png" alt="web design agency project preview">
+                            </a>
+                        </li>
+                    </ul>
+                    <a href="#" class="more-link">
+                        More
+                        <img src="./assets/images/icons/right-arrow.svg" alt="right-arrow">
+                    </a>
+                </section>
+            </div>
+
+            <div class="contact-me-section-container text-img-type-section-container">
+                <section id="contact-me-section" class="text-img-type-section">
+                    <div class="text">
+                        <h2>Contact Me</h2>
+                        <p>We’ll program your site together.</p>
+                        <address>
+                            <p>Email: cognome.nome@gmail.com</p>
+                            <p>Telephone: +39-8888888888</p>
+                        </address>
+                    </div>
+                    <img src="./assets/images/illustrations/web-development-illustration-2.png" alt="web developing illustration">
+                </section>
+            </div>
+
+            <div class="footer-container">
+                <footer>
+                    <p>&copy;My portfolio 2025</p>
+                </footer>
+            </div>
+
+        </div>
+    </body>
+</html>

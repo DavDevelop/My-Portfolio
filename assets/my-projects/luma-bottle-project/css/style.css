@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Outfit:wght@100..900&display=swap');
+
+:root{
+    --white: #fff;
+    --primary: #121312;
+    --secondary: #D0DCEF;
+    --secondary-gradient: #777E89;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: calc(14px + 1vw);
+    font-family: Outfit, sans-serif;
+    color: var(--white);
+    scroll-behavior: smooth;
+}
+
+h1{
+    font-size: 3.5rem;
+    letter-spacing: 0.3rem;
+    line-height: 4rem;
+}
+
+h2{
+    font-size: 1.2rem
+}
+
+p{
+    font-family: Domine, serif;
+    font-size: 0.6rem;
+    color: var(--secondary)
+}
+
+/*header*/
+
+header{
+    height: 100vh;
+    background-image: linear-gradient(var(--secondary) 85%, var(--secondary-gradient));
+    display: grid;
+    grid-template-rows: 50px auto;
+    grid-template-columns: 60% 40%;
+    box-shadow: 0 4px 4px #12131225;
+    position: relative; /*per creare un nuovo stacking context*/
+    z-index: 1;
+}
+
+nav{
+    grid-column: span 2;
+    background-color: var(--primary);
+    padding: 0 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 4px #D0DCEF25;
+    z-index: 1; /*per far comparire l'ombra anche su .intro-text-container*/
+}
+
+nav .page-links-container{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+nav .page-links-container a{
+    font-family: Outfit, sans-serif;
+    color: var(--white);
+    text-decoration: none;
+    font-size: 17px;
+    transition: 150ms;
+}
+
+nav .page-links-container a:hover{
+    color: var(--secondary);
+}
+
+nav .menu-button{
+    background: none;
+    border: none;
+    height: 30px;
+    display: none;
+}
+
+.intro-text-container{
+    padding: 0 1rem 0 3rem;
+    height: 100%;
+    background-image: linear-gradient(var(--primary) 85%, #2A2E2A);
+    clip-path: url(#clip);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.intro-text-container h1{
+    letter-spacing: 0.3rem;
+    line-height: 4rem;
+    margin-bottom: 5px;
+}
+
+.intro-text-container p{
+    width: 80%;
+    font-size: 0.75rem;
+    letter-spacing: 0.08rem;
+    line-height: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.intro-text-container button{
+    height: 1.6rem;
+    width: 4.99rem; /* aspect-ratio: 181 /58 */
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.65rem;
+    font-weight: 500;
+    transition: 150ms;
+}
+
+.intro-text-container button:hover{
+    color: var(--secondary);
+    background-color: transparent;
+    border: 2px solid var(--secondary);
+}
+
+.header-img-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.black-luma-bottle-header-img{
+    height: 20rem;
+    rotate: 3deg; /*mi manca javascript per calcolarlo interattivamente. A quanto pare non si può fare con CSS*/
+    transition: 170ms ease-in;
+}
+
+.black-luma-bottle-header-img:hover{
+    transform: scale(1.02);
+}
+
+.arrow-svg{
+    height: 1.5rem;
+    position: absolute;
+    top: calc(100vh - 100px);
+    left: 3rem;
+}
+
+/*Features section*/
+
+#features{
+    background-color: var(--secondary);
+    padding: 70px 3rem 120px 3rem;
+}
+
+.features-container{
+    background-color: var(--primary);
+    box-shadow: 0 0 4px 4px #12131225;
+    border-radius: 4px;
+}
+
+.feature{
+    padding: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.feature p{
+    letter-spacing: 0.04rem;
+    line-height: 0.9rem;
+    margin-top: 10px;
+}
+
+.feature img{
+    height: 8rem;
+    border-radius: 4px;
+}
+
+.feature img.shoe-svg, .feature img.light-svg{
+    height: 1rem;
+    position: relative;
+}
+
+/*Sistemazione dimensioni e posizione degli svg della sezione feature*/
+
+.feature img.shoe-svg{
+    left: 0.1rem;
+}
+
+.feature img.light-svg{
+    left: -0.1rem;
+    top: 0.1rem;
+    scale: 1.1;
+}
+
+/*Bottle set section*/
+
+#bottle-set{
+    background-image: linear-gradient(var(--secondary), #777E89);
+    padding: 0 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#bottle-set h2{
+    color: var(--primary);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.1rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#bottle-set img{
+    width: 90%;
+}
+
+/*Footer*/
+
+footer{
+    height: 50px;
+    padding-left: 3rem;
+    background-color: var(--primary);
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+}
+
+
+/*media queries*/
+
+@media (max-width: 690px){
+
+    /*header*/
+
+    header{
+        height: auto;
+    }
+
+    nav{
+        padding: 0 1rem;
+    }
+
+    nav .page-links-container{
+        display: none;;
+    }
+
+    nav .menu-button{
+        display: block;
+    }
+
+    header .intro-text-container{
+        grid-column: auto / span 2;
+        clip-path: none;
+        text-align: center;
+        padding: 100px 1rem;
+        align-items: center;
+    }
+
+    .intro-text-container p{
+        width: 100%;
+    }
+
+    .arrow-svg{
+        display: none;
+    }
+
+    .header-img-container{
+        grid-column: auto / span 2;
+        padding: 50px 1rem;
+    }
+
+    /*features*/
+
+    #features{
+        padding: 70px 1rem 120px 1rem; 
+    }
+
+    .feature{
+        flex-direction: column;
+    }
+
+    .feature img:not(.shoe-svg, .light-svg){
+        width: 100%;
+        object-fit: cover;
+    }
+
+    /*Bottle set section*/
+
+    #bottle-set{
+        padding: 0 1rem;
+    }
+
+    #bottle-set img{
+        width: 95%;
+    }
+
+    /*Footer*/
+
+    footer{
+        padding-left: 1rem;
+    }
+
+}

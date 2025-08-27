@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Luma Bottle</title>
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+
+        <!--intro-text-container clip; non visibile come elemento a parte-->
+        <svg width="0" height="0" viewport="0 0 100 100" style="display: block" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <clipPath id="clip" clipPathUnits="objectBoundingBox">
+                    <polygon points="0, 0, 1, 0, 0.96, 1, 0, 1" />
+                </clipPath>
+            </defs>
+        </svg>
+
+        <header>
+            <nav>
+                <a href="#"><img src="./resources/Images/Logo.png" alt="LUMA logo" id="logo" height="20"></a>
+                <div class="page-links-container">
+                    <a href="#">Chi siamo</a>
+                    <a href="#">Contatti</a>
+                </div>
+                <button class="menu-button"><img src="./resources/Icons/menu.svg" alt="" height="30"></button>
+            </nav>
+            
+            <div class="intro-text-container">
+                <h1>Luma Bottle</h1>
+                <p>La borraccia intelligente che illumina la tua idratazione.</p>
+                <button>Compra Ora</button>
+            </div>
+            <div class="header-img-container">
+                <img src="./resources/Images/luma-bottle-1.png" alt="black luma bottle" class="black-luma-bottle-header-img">
+            </div>
+            
+
+            <img src="./resources/Icons/down-arrow.svg" alt="down arrow" class="arrow-svg">
+        </header>
+
+        <section id="features">
+            <div class="features-container">
+                <section class="feature sport-feature">
+                <img src="./resources/Images/luma-bottle-2.png" alt="grey luma bottle in sport">
+                <div>
+                    <h2>L'energia che ti segue nello sport <img src="./resources/Icons/sport.svg" alt="sport shoes" class="shoe-svg"></h2>
+                    <p>Non è una semplice borraccia, è la tua alleata di performance. Grazie al design resistente ed elegante, mantiene la tua bevanda sempre alla temperatura ideale, ovunque ti alleni.</p>
+                </div>
+                </section>
+                <section class="feature light-feature">
+                    <img src="./resources/Images/luma-bottle-3.jpg" alt="black luma bottle with led on">
+                    <div>
+                        <h2>La luce che ti ricorda di dare il massimo <img src="./resources/Icons/light.svg" alt="light" class="light-svg"></h2>
+                        <p>Un segnale luminoso che diventa il tuo coach personale: bere al momento giusto per andare sempre più lontano.</p>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section id="bottle-set">
+            <h2>Un set di colori tutto da scegliere</h2>
+            <img src="./resources/Images/luma-bottle-set-clipped.png" alt="bottle colors set">
+        </section>
+
+        <footer>
+            <p>©2025</p>
+        </footer>
+    </body>
+</html>

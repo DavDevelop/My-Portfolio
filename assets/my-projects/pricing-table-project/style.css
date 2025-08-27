@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+    --basic-standard-darker: #222831;
+    --basic-standard-light: #FFD369;
+    --basic-standard-lighter: #EEEEEE;
+
+    --dark: #393E46;
+
+    --premium-darker: #4A1D6B;
+    --premium-light: #9139D1;
+    --premium-lighter: #FBDEFF;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-family: Poppins, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.main{
+    flex: 0 1 1000px;
+    margin-bottom: 18vh;
+    padding: 0 30px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 37px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border-radius: 6px;
+    padding: 15px 20px 20px 20px;
+    z-index: 0; /*To create a new stacking context*/
+}
+
+.card::before{
+    content: "";
+    inset: 0;
+    position: absolute;
+    padding: 2px;
+    border-radius: 4px;
+    z-index: -1;
+    -webkit-mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+    mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+    -webkit-mask-clip: content-box, border-box;
+    mask-clip: content-box, border-box;
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+}
+
+.card > *:not(ul){
+    text-align: center;
+}
+
+ul{
+    font-size: 0.9375rem;
+    line-height: 2;
+    margin-top: 20px;
+    padding-left: 15%;
+    color: var(--dark);
+}
+
+button{
+    align-self: center;
+    margin-top: auto; /*Nei flex items: spinge il box al massimo ai lati del contenitore*/
+    width: 49%;
+    height: 38.22px;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    font-size: 1.125rem;
+    font-family: inherit;
+    font-weight: 600;
+    color: #fff;
+    transition: all 250ms ease;
+}
+
+.basic-card{
+    flex-basis: 255.37px;
+    height: 347.5px;
+    background-color: var(--basic-standard-lighter);
+    box-shadow: 0 4px 6px var(--basic-standard-darker);
+}
+
+.standard-card{
+    flex-basis: 255.37px;
+    height: 390.94px;
+    order: 3;
+    background-color: var(--basic-standard-lighter);
+    box-shadow: 0 4px 6px var(--basic-standard-darker);
+}
+
+.basic-card::before, .standard-card::before{
+    background-image: linear-gradient(135deg, var(--basic-standard-darker), #888);
+}
+
+.basic-card h1, .standard-card h1{
+    color: var(--basic-standard-darker);
+    font-size: 2rem;
+}
+
+.basic-card h2, .standard-card h2{
+    color: var(--basic-standard-light);
+    font-size: 2.125rem;
+}
+
+.basic-card button, .standard-card button{
+    background-color: var(--basic-standard-darker);
+}
+
+.basic-card button:hover, .standard-card button:hover{
+    background-color: transparent;
+    border-color: var(--basic-standard-darker);
+    color: var(--basic-standard-darker);
+}
+
+.premium-card{
+    flex-basis: 283.84px;
+    height: 434.38px;
+    background-color: var(--premium-lighter);
+    box-shadow: 0 8px 6px var(--premium-darker);
+}
+
+.premium-card::before{
+    background-image: linear-gradient(var(--premium-darker), var(--premium-light));
+}
+
+.premium-card h1{
+    color: var(--premium-darker);
+    font-size: 2.25rem;
+}
+
+.premium-card h2{
+    color: var(--premium-light);
+    font-size: 2.375rem;
+}
+
+.premium-card button{
+    background-color: var(--premium-darker);
+}
+
+.premium-card button:hover{
+    background-color: transparent;
+    border-color: var(--premium-darker);
+    color: var(--premium-darker);
+}
+
+@media (max-width: 800px){
+    body{
+        height: auto;
+    }
+
+    .main{
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 20px 10px;
+        margin-bottom: 20px;
+    }   
+
+    .card{
+        width: clamp(270px, 70%, 400px);
+        flex-basis: 350px;
+    }
+
+    .standard-card{
+        order: 2;
+    }
+
+    .premium-card{
+        order: 3;
+    }
+}

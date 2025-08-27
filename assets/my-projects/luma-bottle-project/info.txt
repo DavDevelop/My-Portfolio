@@ -1,0 +1,3 @@
+Il corso consigliava di esercitarsi su un sito per un hotel. Io ho deciso di farlo con una landing page di un prodotto: LumaBottle.
+
+Pagina online: https://davdevelop.github.io/luma-bottle-webpage/
